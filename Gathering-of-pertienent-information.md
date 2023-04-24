@@ -6,5 +6,5 @@
 |3| Arduino nano| Responsible for managing the motor and ensuring that it runs smoothly and efficiently| Jumper wires| It can be short circuited and short cut(jump) to the electric circuit| https://youtu.be/ahmrUTM48sQ|
 |4| Solenoid| Producing an electromagnetic field in the surrounding of the movable core| - | - | https://youtu.be/ZdLs4QHct60|
 |5| LM7812CV| Provide 12 v output when an input voltage of 14 v - 35 v is provided| Tactile button| Allows electricity to flow in an electrical circuit by manually pressing the operating section| https://youtu.be/RI-aP_Ko1_M|
-|6| LM7805CV| A three-terminal linear voltage regulator with a fixed output voltage of 5 volts| -| -|  https://youtu.be/ZdLs4QHct60|
+|6| LM7805CV| A three-terminal linear voltage regulator with a fixed output voltage of 5 volts| -| -|  https://www.ijert.org/design-and-construction-of-automated-stamping-machine-for-small-scale-industries|
 |7| DC Jack| Convention is for the center pin to be power and the outer sleeve to the ground, but reversing the connection is acceptable| -| -|https://youtu.be/ZdLs4QHct60|
