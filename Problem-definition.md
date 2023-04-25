@@ -10,7 +10,7 @@
 |2| Do you want the machine to be portable?| Yes, it should be portable| Objective|
 |3| What is the budget of the machine?| The cost should not exceed more than 5000 rupees| Constraint|
 |4| How long should it take to stamp each piece of paper?| It should take less 5 seconds| Constraint|
-|5| How are the papers to be dispensed?| It should dispense the papers automatically| Function|
+|5| How are the papers to be dispensed?| It should dispense the papers once the stamping is done| Function|
 |6| What should be the dimension of the machine?| It should be within 2x2x2 cubic meters| Constraint|
 |7| How should the ink be inserted into the device?| It should be placed manually in the machine| Objective|
 |8| How quickly do you need the machine?| Within 90 days| Constraint|
@@ -52,15 +52,25 @@ Step 1: Prepare a list of design constraints
 |2| Machine should take less than 5 seconds to stamp|
 |3| Machine should be within 2x2x2 cubic meters|
 |4| Machine should be ready within 90 days|
+|5| Machine should stamp one paper at a time|
  
 ### Problem definition version 1.2:-
 
-Design a semi-automatic stamping bot, which is able to do accurate and hygienic stamping process, it should be portable and user friendly. Machine must not exceed the dimension 2x2x2 of  cubic meters , budget to build should not exceed Rs. 5000 and it should take less than 5 seconds to stamp.
+Design a semi-automatic stamping bot, which is able to do accurate and hygienic stamping process, it should be portable and user friendly. Machine must not exceed the dimension 2x2x2 of  cubic meters , machine should stamp one paper at a time, budget to build should not exceed Rs. 5000 and it should take less than 5 seconds to stamp.
 
 ## 1.5 Establish functions
 Step 1: Prepare a list of design functions
                Table 5: Identified Functions
 | Sl.No | Functions |
 |-------|-----------|
-|1| |
-|2|
+|1| Stamping of papers|
+|2| Initiate stamping|
+|3| Holding of the stamp|
+|4| Application of ink on the stamp|
+|5| Sense the paper|
+|6| Dispensing of the paper|
+|7| Indication once the stamping is done|
+|8| Machine ON/OFF|
+### Problem definition version 1.3:-
+
+Create a semi-automatic device that is portable, can stamp paper until the power is cut off, allows the user to manually place the ink pad, is light weight, user-friendly and aesthetically pleasing, can dispense paper, and can collect paper in a stationary box for retrieval. The price should not be more than Rs 5000, one sheet of paper should be stamped in 5 seconds, and 2*2*2 cubic meters of area should be required. The bot must be built within 90 days.
