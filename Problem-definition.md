@@ -2,8 +2,55 @@
 
 
 
-### 1.1 Question and answer
-
+## 1.1 Question and answer
+                                                              Table 1: Question and answers
 | Sl.No | Questions | Answers | Objective/Function/Constraint |
 |-------|-----------|---------|-------------------------------|
-|1|
+|1| Machine type?(For stamping as office assistant bot)| semi automatic machine | Objective|
+|2| Do you want the machine to be portable?| Yes, it should be portable| Objective|
+|3| What is the budget of the machine?| The cost should not exceed more than 5000 rupees| Constraint|
+|4| How long should it take to stamp each piece of paper?| It should take less 5 seconds| Constraint|
+|5| How are the papers to be dispensed?| It should dispense the papers automatically| Function|
+|6| What should be the dimension of the machine?| It should be within 2*2*2 cubic meters| Constraint|
+|7| How should the ink be inserted into the device?| It should be placed manually in the machine| Objective|
+|8| How quickly do you need the machine?| Within 90 days| Constraint|
+|9| How much should the machine weigh?| It should be light weight| Objective|
+|10| What should be the complexity of the machine?| It should be user friendly| Objective|
+|11| What other features do you expect from this bot?| It should be aesthetically beautiful| Objective|
+
+### 1.2 Basic survey and requirements
+                                                        Table 2: Observation from a literature survey
+| Sl.No | Observation from Surveys | Requirements |
+|-------|--------------------------|--------------|
+|1| Weight of Machine | It should be easy to carry and transportable|
+|2| No of operations | The machine should work fine for at least 10 to 14 attempts|
+|3| Cost | Machine should be built with minimum budget|
+|4| Materials to be used | Materials used to build, must be non toxic and light weight|
+
+## 1.3 Identifying Client's Objectives
+Step 1: Prepare a list of design objectives
+              Table 3: Objectives identified
+| Sl.No | Objectives |
+|-------|------------|
+|1| Machine should be semi automatic machine|
+|2| Machine should be portable|
+|3| Ink should be placed manually in the machine|
+|4| Machine should be light weight|
+|5| Machine should be user friendly|
+|6| Machine should be aesthetically beautiful|
+
+### Problem definition version 1.1:-
+
+Design a automatic stamping bot , which is able to do accurate and hygienic stamping process, it should be portable and user-friendly.
+
+## 1.4 Identify constraints
+Step 1: Prepare a list of design constraints
+                 Table 4: Identified Constraints
+| Sl.No | Constraints |
+|-------|-------------|
+|1| The cost should not exceed more than 5000 rupees|
+|2| Machine should take less than 5 seconds to stamp|
+|3| Machine should be within 2*2*2 cubic meters|
+|4| Machine should be ready within 90 days|
+ 
+### Problem definition version 1.2:-
