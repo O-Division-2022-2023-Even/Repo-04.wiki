@@ -11,7 +11,7 @@
 |3| What is the budget of the machine?| The cost should not exceed more than 5000 rupees| Constraint|
 |4| How long should it take to stamp each piece of paper?| It should take less 5 seconds| Constraint|
 |5| How are the papers to be dispensed?| It should dispense the papers automatically| Function|
-|6| What should be the dimension of the machine?| It should be within 2*2*2 cubic meters| Constraint|
+|6| What should be the dimension of the machine?| It should be within 2x2x2 cubic meters| Constraint|
 |7| How should the ink be inserted into the device?| It should be placed manually in the machine| Objective|
 |8| How quickly do you need the machine?| Within 90 days| Constraint|
 |9| How much should the machine weigh?| It should be light weight| Objective|
@@ -32,7 +32,7 @@ Step 1: Prepare a list of design objectives
               Table 3: Objectives identified
 | Sl.No | Objectives |
 |-------|------------|
-|1| Machine should be semi automatic machine|
+|1| Machine should be semi-automatic machine|
 |2| Machine should be portable|
 |3| Ink should be placed manually in the machine|
 |4| Machine should be light weight|
@@ -41,7 +41,7 @@ Step 1: Prepare a list of design objectives
 
 ### Problem definition version 1.1:-
 
-Design a automatic stamping bot , which is able to do accurate and hygienic stamping process, it should be portable and user-friendly.
+Design a semi-automatic stamping bot , which is able to do accurate and hygienic stamping process, it should be portable and user-friendly.
 
 ## 1.4 Identify constraints
 Step 1: Prepare a list of design constraints
@@ -50,9 +50,17 @@ Step 1: Prepare a list of design constraints
 |-------|-------------|
 |1| The cost should not exceed more than 5000 rupees|
 |2| Machine should take less than 5 seconds to stamp|
-|3| Machine should be within 2*2*2 cubic meters|
+|3| Machine should be within 2x2x2 cubic meters|
 |4| Machine should be ready within 90 days|
  
 ### Problem definition version 1.2:-
 
-Design a automatic stamping bot, which is able to do accurate and hygienic stamping process, it should be portable and user friendly. Machine must not exceed the dimension 2*2*2 of  cubic meters , budget to build should not exceed Rs. 5000 and it should take less than 5 seconds to stamp.
+Design a semi-automatic stamping bot, which is able to do accurate and hygienic stamping process, it should be portable and user friendly. Machine must not exceed the dimension 2x2x2 of  cubic meters , budget to build should not exceed Rs. 5000 and it should take less than 5 seconds to stamp.
+
+## 1.5 Establish functions
+Step 1: Prepare a list of design functions
+               Table 5: Identified Functions
+| Sl.No | Functions |
+|-------|-----------|
+|1| |
+|2|
