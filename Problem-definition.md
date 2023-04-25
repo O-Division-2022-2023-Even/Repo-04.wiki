@@ -54,3 +54,5 @@ Step 1: Prepare a list of design constraints
 |4| Machine should be ready within 90 days|
  
 ### Problem definition version 1.2:-
+
+Design a automatic stamping bot, which is able to do accurate and hygienic stamping process, it should be portable and user friendly. Machine must not exceed the dimension 2*2*2 of  cubic meters , budget to build should not exceed Rs. 5000 and it should take less than 5 seconds to stamp.
