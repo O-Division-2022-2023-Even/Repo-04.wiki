@@ -1,6 +1,5 @@
 # Need statement :
-
-
+The bot should perform one of the following task, punching, labelling, stamping, sticking and packing using different mechanisms.
 
 ## 1.1 Question and answer
                                                               Table 1: Question and answers
