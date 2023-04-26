@@ -9,8 +9,8 @@
 |1| Machine type?(For stamping as office assistant bot)| semi automatic machine | Objective|
 |2| Do you want the machine to be portable?| Yes, it should be portable| Objective|
 |3| What is the budget of the machine?| The cost should not exceed more than 5000 rupees| Constraint|
-|4| How long should it take to stamp each piece of paper?| It should take less 5 seconds| Constraint|
-|5| How are the papers to be dispensed?| It should dispense the papers once the stamping is done| Function|
+|4| How long should it take to stamp each piece of paper?| It should take 5 seconds| Constraint|
+|5|Do you want the machine to dispense the papers?| Yes, it should dispense the papers once the stamping is done| Function|
 |6| What should be the dimension of the machine?| It should be within 2x2x2 cubic meters| Constraint|
 |7| How should the ink be inserted into the device?| It should be placed manually in the machine| Objective|
 |8| How quickly do you need the machine?| Within 90 days| Constraint|
@@ -73,4 +73,4 @@ Step 1: Prepare a list of design functions
 |8| Machine ON/OFF|
 ### Problem definition version 1.3:-
 
-Create a semi-automatic device that is portable, can stamp paper until the power is cut off, allows the user to manually place the ink pad, is light weight, user-friendly and aesthetically pleasing, can dispense paper, and can collect paper in a stationary box for retrieval. The price should not be more than Rs 5000, one sheet of paper should be stamped in 5 seconds, and 2*2*2 cubic meters of area should be required. The bot must be built within 90 days.
+Create a semi-automatic device that is portable, can stamp paper until the power is cut off, allows the user to manually place the ink pad, is light weight, user-friendly and aesthetically pleasing, can dispense paper, and can collect paper in a stationary box for retrieval. The price should not be more than Rs 5000, one sheet of paper should be stamped in 5 seconds, and 2x2x2 cubic meters of area should be required. The bot must be built within 90 days.
